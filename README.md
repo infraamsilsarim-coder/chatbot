@@ -1,4 +1,4 @@
-# AI Chatbot with NLP - CODTECH Internship Task 3
+# AI Chatbot with NLP 
 
 A simple yet effective AI chatbot built using Python and NLTK (Natural Language Toolkit) that can answer user queries through natural language processing.
 
@@ -67,5 +67,3 @@ Bot: Goodbye! Have a great day!
 
 ---
 
-**CODTECH Internship - Task 3**  
-*AI Chatbot with Natural Language Processing*
